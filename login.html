@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fivr</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Fivr</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Search..." >
+                <button onclick="alert('Search doesn\'t actually work')">Search</button>
+            </div>
+            <div class="header-nav">
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="login.html" aria-current="page">Login</a>
+                    <a href="signup.html">Sign Up</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section id="login">
+                <h2>Login</h2>
+                <form action="https://httpbin.org/post" method="post">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                    <button type="submit">Login</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 My Web Page. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

@@ -3,30 +3,69 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>My Web Page</title>
+        <title>Fivr</title>
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
         <header>
-            <h1>Welcome to My Web Page</h1>
-            <nav>
-                <a href="#section1">Section 1</a>
-                <a href="#section2">Section 2</a>
-                <a href="#section3">Section 3</a>
-            </nav>
+            <h1>Fivr</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Search..." >
+                <button onclick="alert('Search doesn\'t actually work')">Search</button>
+            </div>
+            <div class="header-nav">
+                <nav>
+                    <a href="#introduction">Introduction</a>
+                    <a href="#commissions">Commissions</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <nav>
+                    <a href="index.html" aria-current="page">Home</a>
+                    <a href="login.html">Login</a>
+                    <a href="signup.html">Sign Up</a>
+                </nav>
+            </div>
         </header>
         <main>
-            <section id="section1">
-                <h2>Section 1</h2>
-                <p>This is the content of section 1.</p>
+            <section id="introduction">
+                <div>
+                    <h2>Introduction</h2>
+                    <p>This is the content of the introduction.</p>
+                </div>
             </section>
-            <section id="section2">
-                <h2>Section 2</h2>
-                <p>This is the content of section 2.</p>
+            <section id="commissions">
+                <h2>Commissions</h2>
+                <p>Here are the available commissions.</p>
+                <div class="commission-list cards">
+                    <div class="commission-item card">
+                        <img src="https://via.placeholder.com/150" alt="Commission 1">
+                        <h3>Commission 1</h3>
+                        <p>Description of Commission 1.</p>
+                    </div>
+                    <div class="commission-item card">
+                        <img src="https://via.placeholder.com/150" alt="Commission 2">
+                        <h3>Commission 2</h3>
+                        <p>Description of Commission 2.</p>
+                    </div>
+                    <div class="commission-item card">
+                        <img src="https://via.placeholder.com/150" alt="Commission 3">
+                        <h3>Commission 3</h3>
+                        <p>Description of Commission 3.</p>
+                    </div>
+                </div>
             </section>
-            <section id="section3">
-                <h2>Section 3</h2>
-                <p>This is the content of section 3.</p>
+            <section id="contact">
+                <h2>Contact</h2>
+                <p>Don't hesitate to reach out to us!</p>
+                <form action="https://httpbin.org/post" method="post">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
             </section>
         </main>
         <footer>
