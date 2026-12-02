@@ -16,6 +16,7 @@ header {
     background-color: var(--primary-color);
     color: #fff;
     padding: 20px;
+    gap: 20px;
     text-align: center;
     display: flex;
     justify-content: space-around;
@@ -85,6 +86,12 @@ form input, form textarea {
     padding: 5px;
     border: 1px solid #ccc;
     border-radius: 5px;
+}
+form input:invalid, form textarea:invalid {
+    border-color: red;
+}
+form input:valid, form textarea:valid {
+    border-color: green;
 }
 button {
     background-color: var(--secondary-color);
@@ -172,4 +179,19 @@ div.search-bar input[type="text"] {
 }
 .card a.button:hover {
     background-color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    section#introduction div {
+        width: 100%;
+        max-width: none;
+    }
+    #search-bar {
+        flex-direction: column;
+        gap: 5px;
+    }
 }
